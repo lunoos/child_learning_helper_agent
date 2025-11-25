@@ -1,0 +1,42 @@
+{
+  "Riya": {
+    "name": "Riya",
+    "skills": {
+      "Math: Counting 1-5": {
+        "status": "Strong",
+        "evidence": []
+      }
+    }
+  },
+  "Kabir": {
+    "name": "Kabir",
+    "skills": {
+      "Math: Counting 1-5": {
+        "status": "Emerging",
+        "evidence": []
+      }
+    }
+  },
+  "Rohan": {
+    "name": "Rohan",
+    "skills": {
+      "Math: Counting 1-5": {
+        "status": "Strong",
+        "evidence": [
+          "Rohan counted 1-5 reliably today in the Feed the Lion game."
+        ]
+      }
+    }
+  },
+  "Sara": {
+    "name": "Sara",
+    "skills": {
+      "Social: Turn-taking": {
+        "status": "Lagging",
+        "evidence": [
+          "Sara often grabs toys and struggles with turn-taking during free play."
+        ]
+      }
+    }
+  }
+}
